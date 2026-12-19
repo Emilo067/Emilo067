@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="252" viewBox="0 0 1040 252" role="img" aria-labelledby="title description">
+  <title id="title">Emil Gasanov — Web Developer</title>
+  <desc id="description">A dark navy and teal developer profile banner with geometric circuit lines and a terminal-inspired code symbol.</desc>
+  <defs>
+    <linearGradient id="background" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0%" stop-color="#0B1220"/>
+      <stop offset="100%" stop-color="#132D35"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="82%" cy="37%" r="62%">
+      <stop offset="0%" stop-color="#2DD4BF" stop-opacity=".18"/>
+      <stop offset="100%" stop-color="#2DD4BF" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse">
+      <path d="M36 0H0V36" fill="none" stroke="#8AA9BB" stroke-opacity=".10"/>
+    </pattern>
+    <clipPath id="frame"><rect width="1040" height="252" rx="18"/></clipPath>
+  </defs>
+  <g clip-path="url(#frame)">
+    <rect width="1040" height="252" fill="url(#background)"/>
+    <rect width="1040" height="252" fill="url(#glow)"/>
+    <rect x="650" width="390" height="252" fill="url(#grid)"/>
+    <g fill="none" stroke="#4FD1C5" stroke-width="1.5" opacity=".3">
+      <path d="M1040 37H919l-45 45H780l-25-25H671"/>
+      <path d="M1040 215H909l-36-36H774l-29 29H673"/>
+      <path d="M1040 126H948M696 126H650"/>
+      <circle cx="671" cy="57" r="4" fill="#4FD1C5"/>
+      <circle cx="673" cy="208" r="4" fill="#4FD1C5"/>
+    </g>
+    <g transform="translate(780 56)">
+      <rect width="160" height="140" rx="18" fill="#0C1926" stroke="#367A7F" stroke-width="1.5"/>
+      <path d="M0 33H160" stroke="#367A7F" stroke-width="1.5"/>
+      <circle cx="18" cy="17" r="3" fill="#5EEAD4"/>
+      <circle cx="29" cy="17" r="3" fill="#5A8F96"/>
+      <circle cx="40" cy="17" r="3" fill="#355B6C"/>
+      <path d="M44 76L27 90l17 14M116 76l17 14-17 14M92 68l-24 44" fill="none" stroke="#5EEAD4" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+    <rect x="55" y="46" width="28" height="4" rx="2" fill="#5EEAD4"/>
+    <text x="95" y="51" font-family="ui-monospace, Consolas, monospace" font-size="15" font-weight="600" letter-spacing="2" fill="#8FE7DC">HELLO, WORLD</text>
+    <text x="52" y="122" font-family="Segoe UI, Arial, sans-serif" font-size="54" font-weight="700" letter-spacing="-1.5" fill="#F0F6FC">Emil Gasanov</text>
+    <text x="56" y="164" font-family="Segoe UI, Arial, sans-serif" font-size="24" font-weight="500" fill="#B5CDDD">Web Developer</text>
+    <text x="56" y="207" font-family="ui-monospace, Consolas, monospace" font-size="15" fill="#8FE7DC">TypeScript  /  Frontend  /  Backend</text>
+    <rect x=".75" y=".75" width="1038.5" height="250.5" rx="17.25" fill="none" stroke="#34616C" stroke-width="1.5"/>
+  </g>
+</svg>
